@@ -1,0 +1,51 @@
+.bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 40;
+  background: var(--black);
+  color: #fff;
+  border-top: 2px solid var(--gold);
+  padding: 12px 20px calc(12px + env(safe-area-inset-bottom, 0px));
+  display: flex;
+  gap: 14px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.btn {
+  display: inline-block;
+  border: none;
+  cursor: pointer;
+  font: inherit;
+  padding: 8px 16px;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: 0.2s;
+  font-size: 0.85rem;
+}
+.ghost {
+  background: transparent;
+  color: #fff;
+  border: 2px solid var(--navy);
+}
+.ghost:hover {
+  background: var(--navy);
+}
+.whatsapp {
+  background: #25d366;
+  color: #04210f;
+}
+.whatsapp:hover {
+  background: #3be67b;
+}
