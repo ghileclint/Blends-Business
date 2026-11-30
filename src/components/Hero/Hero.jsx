@@ -1,6 +1,6 @@
 import styles from "./Hero.module.css";
 import { openWhatsApp } from "../../utils/whatsapp";
-import HeroImg from "../../assets/hero.jpg";
+import HeroImg from "../../assets/register.jpg";
 import { FaWhatsapp } from "react-icons/fa6";
 
 export default function Hero() {
